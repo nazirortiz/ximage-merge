@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>XImageMerge</title>
+  <link rel="icon" href="icons/48.png">
+  <link rel="stylesheet" href="editor.css">
+  <script type="module" src="editor.js"></script>
+</head>
+<body>
+  <aside>
+    <header>
+      <h1><img src="icons/48.png" alt="">XImageMerge</h1>
+      <a id="source" target="_blank" rel="noreferrer" hidden></a>
+    </header>
+
+    <section>
+      <h2>Orden</h2>
+      <p class="hint">Arrastra para reordenar. Desmarca las que no quieras unir.</p>
+      <ol id="pieces"></ol>
+    </section>
+
+    <section>
+      <h2>Disposición</h2>
+      <div id="modes" class="modes" role="radiogroup" aria-label="Disposición">
+        <label><input type="radio" name="mode" value="vertical" checked><span>Vertical</span></label>
+        <label><input type="radio" name="mode" value="horizontal"><span>Horizontal</span></label>
+        <label><input type="radio" name="mode" value="grid"><span>Cuadrícula</span></label>
+      </div>
+      <button id="detect" type="button" disabled>Detectar automáticamente</button>
+    </section>
+
+    <section>
+      <label class="format">Formato
+        <select id="format">
+          <option value="image/png">PNG (sin pérdida)</option>
+          <option value="image/jpeg">JPG (más ligero)</option>
+        </select>
+      </label>
+      <button id="save" class="primary" type="button" disabled>Descargar unida</button>
+      <button id="save-all" type="button" disabled>Descargar por separado</button>
+    </section>
+    <p id="status" role="status">Cargando imágenes…</p>
+  </aside>
+  <main><canvas id="preview" width="0" height="0"></canvas></main>
+</body>
+</html>

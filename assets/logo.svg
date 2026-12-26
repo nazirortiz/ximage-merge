@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="XImageMerge">
+  <defs>
+    <clipPath id="top"><path d="M24 14h80a10 10 0 0 1 10 10v36H14V24a10 10 0 0 1 10-10z"/></clipPath>
+    <clipPath id="bottom"><path d="M14 68h100v36a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z"/></clipPath>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#12263a"/>
+  <g clip-path="url(#top)">
+    <path fill="#ffb59e" d="M0 0h128v128H0z"/>
+    <circle cx="46" cy="60" r="25" fill="#fff3d6"/>
+    <path fill="#e4572e" d="M50 104 90 34l50 70z"/>
+  </g>
+  <g clip-path="url(#bottom)">
+    <path fill="#ffb59e" d="M0 0h128v128H0z"/>
+    <circle cx="46" cy="60" r="25" fill="#fff3d6"/>
+    <path fill="#e4572e" d="M34 132 90 34l50 98z"/>
+    <path fill="#1f7a8c" d="M0 98 34 80l40 24 30-14 30 16v30H0z"/>
+  </g>
+  <path d="M34 53v22M64 53v22M94 53v22" stroke="#12263a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M34 53v22M64 53v22M94 53v22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

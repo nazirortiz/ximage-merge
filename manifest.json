@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "XImageMerge",
+  "version": "1.2.0",
+  "description": "Descarga imágenes y videos de posts de X en la mejor calidad disponible y une imágenes divididas en segmentos.",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://pbs.twimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Unir imágenes del post visible"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

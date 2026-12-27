@@ -34,3 +34,9 @@ export function baseName(post) {
   const clean = (s) => String(s || '').replace(/[^\w-]/g, '');
   return `${clean(post.user) || 'x'}_${clean(post.id) || 'post'}`;
 }
+
+/** Download path. More than two files go together in a folder for the post. */
+export function filePath(post, suffix, count) {
+  const base = baseName(post);
+  return `${count > 2 ? `${base}/` : ''}${base}_${suffix}`;
+}

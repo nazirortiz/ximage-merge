@@ -16,6 +16,7 @@
 - **Une segmentos.** Compara los bordes de las imágenes para encontrar el orden y la disposición: vertical, horizontal o cuadrícula. También puedes ajustarlos a mano.
 - **Descarga imágenes** en el tamaño original que guarda X.
 - **Descarga videos y GIF** en el MP4 de mayor bitrate que ofrece X.
+- **Agrupa en una carpeta** las descargas de más de dos archivos.
 - **Trabaja en tu navegador.** No hay servidores propios, analítica ni cuentas.
 
 ## Instalación

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "XImageMerge",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Descarga imágenes y videos de posts de X en la mejor calidad disponible y une imágenes divididas en segmentos.",
   "minimum_chrome_version": "111",
   "permissions": [

@@ -1,4 +1,4 @@
-import { baseName, extension, fetchOriginal } from './images.js';
+import { baseName, extension, fetchOriginal, filePath } from './images.js';
 import { detect, layout } from './stitch.js';
 
 const $ = (id) => document.getElementById(id);
@@ -162,7 +162,9 @@ async function saveMerged() {
 }
 
 async function saveSeparate() {
-  for (const piece of pieces) await saveBlob(piece.blob, `${baseName(post)}_${piece.number}`);
+  for (const piece of pieces) {
+    await saveBlob(piece.blob, filePath(post, piece.number, pieces.length));
+  }
 }
 
 function onSave(button, action) {

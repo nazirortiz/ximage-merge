@@ -13,6 +13,7 @@
 - **Joins segments.** Compares image edges to find their order and layout: vertical, horizontal or grid. You can also adjust both by hand.
 - **Downloads images** at the original size X stores.
 - **Downloads videos and GIFs** as the highest-bitrate MP4 X offers.
+- **Groups downloads in a folder** when there are more than two files.
 - **Runs in your browser.** No servers of its own, analytics or accounts.
 
 The interface is in Spanish.

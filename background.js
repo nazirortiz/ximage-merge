@@ -1,4 +1,4 @@
-import { baseName, extension, fetchOriginal } from './images.js';
+import { extension, fetchOriginal, filePath } from './images.js';
 
 async function downloadAll(post) {
   const results = await Promise.allSettled(post.images.map(async (src, i) => {
@@ -6,7 +6,7 @@ async function downloadAll(post) {
     const ext = extension(response.headers.get('content-type'));
     await chrome.downloads.download({
       url: response.url,
-      filename: `${baseName(post)}_${i + 1}.${ext}`,
+      filename: filePath(post, `${i + 1}.${ext}`, post.images.length),
     });
   }));
   const failed = results.filter((r) => r.status === 'rejected');
@@ -20,7 +20,7 @@ async function downloadVideos(post) {
     if (url.origin !== 'https://video.twimg.com') throw new Error('URL de video no permitida');
     await chrome.downloads.download({
       url: url.href,
-      filename: `${baseName(post)}_video_${i + 1}.mp4`,
+      filename: filePath(post, `video_${i + 1}.mp4`, post.videos.length),
     });
   }
   return { ok: true };

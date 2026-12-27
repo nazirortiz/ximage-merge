@@ -19,7 +19,7 @@ The interface is in Spanish.
 
 ## Install
 
-1. Download `ximagemerge.zip` from the [latest release](https://github.com/nazirortiz/XImageMerge/releases/latest) and unzip it, or clone this repository.
+1. Download `ximage-merge.zip` from the [latest release](https://github.com/nazirortiz/ximage-merge/releases/latest) and unzip it, or clone this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the folder.
 4. Reload any X tabs that were already open.

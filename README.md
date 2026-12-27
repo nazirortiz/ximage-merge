@@ -3,7 +3,7 @@
   <h1>XImageMerge</h1>
   <p>Extensión de Chrome que une imágenes divididas en segmentos y descarga las fotos y videos de un post de X.</p>
 
-  [![CI](https://github.com/nazirortiz/XImageMerge/actions/workflows/ci.yml/badge.svg)](https://github.com/nazirortiz/XImageMerge/actions/workflows/ci.yml)
+  [![CI](https://github.com/nazirortiz/ximage-merge/actions/workflows/ci.yml/badge.svg)](https://github.com/nazirortiz/ximage-merge/actions/workflows/ci.yml)
   [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 
   **Español** · [English](README.en.md)
@@ -20,7 +20,7 @@
 
 ## Instalación
 
-1. Descarga `ximagemerge.zip` de la [última versión](https://github.com/nazirortiz/XImageMerge/releases/latest) y descomprímelo, o clona este repositorio.
+1. Descarga `ximage-merge.zip` de la [última versión](https://github.com/nazirortiz/ximage-merge/releases/latest) y descomprímelo, o clona este repositorio.
 2. Abre `chrome://extensions` y activa el **Modo de desarrollador**.
 3. Pulsa **Cargar descomprimida** y elige la carpeta.
 4. Recarga las pestañas de X que ya tenías abiertas.
@@ -44,7 +44,7 @@ El icono de la barra de Chrome abre el editor con el post visible. En el editor 
 - Los bordes lisos, como un fondo blanco, no dan pistas para la detección. En ese caso eliges tú el orden.
 - Une imágenes de un solo post, no de un hilo.
 - No descarga transmisiones en vivo ni videos sin versión MP4.
-- Depende del HTML y las respuestas de X, así que un cambio en el sitio puede romperla. Si pasa, [abre un issue](https://github.com/nazirortiz/XImageMerge/issues).
+- Depende del HTML y las respuestas de X, así que un cambio en el sitio puede romperla. Si pasa, [abre un issue](https://github.com/nazirortiz/ximage-merge/issues).
 
 ## Privacidad y permisos
 
@@ -62,7 +62,7 @@ No hay dependencias ni paso de compilación. Con Node 22 o posterior:
 
 ```sh
 npm test          # pruebas
-npm run package   # crea dist/ximagemerge.zip
+npm run package   # crea dist/ximage-merge.zip
 ```
 
 | Archivo | Función |
